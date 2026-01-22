@@ -1,15 +1,13 @@
-// src/app/store.js (recommended naming convention)
-import { configureStore } from '@reduxjs/toolkit';
-import newsReducer from './reducers/newsSlice'
+import { createStore, combineReducers, applyMiddleware  } from 'redux'
+import { thunk } from 'redux-thunk'
+import { composeWithDevTools } from '@redux-devtools/extension';
+import newsReducer from './reducers/newsSlice';
+import articleActions from './reducers/articleActionsSlice';
 
-const store = configureStore({
-  reducer: {
-    // Define a top-level state field for each slice
-    news: newsReducer,
-    // Add other reducers here as needed:
-    // users: usersReducer,
-    // posts: postsReducer
-  },
-});
+const rootReducer = combineReducers({
+  news: newsReducer,
+  articleActions: articleActions,
+})
 
+const store = createStore(rootReducer, composeWithDevTools(applyMiddleware(thunk)))
 export default store

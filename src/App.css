@@ -1,1 +1,38 @@
 .stillclock{width: 20px}
+.facePalmIcon{width: 20px;}
+.cartBottomOptions{border-top: 1px solid lightblue}
+.logo{width: 80px}
+.facePalmIcon_story{width: 32px}
+
+body{background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh;}
+
+.readLater{border-radius: 15px; background-color: white}
+.newsCard{border-radius: 15px !important; overflow: hidden; background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); height: 450px !important; transition: all .5s}
+.newsCard:hover{box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);transform: translateY(-5px); transition: all .5s;}
+.navbar{border-radius: 15px;}
+.cardTop{border-bottom: 1px solid #F2F2F2 ; background: linear-gradient(135deg, #f6f8fb 0%, #ffffff 100%); height: 300px}
+.cardBottomOptions{border-top: 1px solid #F2F2F2 ; background: linear-gradient(135deg, #f6f8fb 0%, #ffffff 100%);}
+.gradientText {background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;}
+.storyBody{background: linear-gradient(135deg, #f6f8fb 0%, #ffffff 100%); border-radius: 15px;}
+    .cardImg{width: 200px; height: 150px; border-radius: 15px;}
+
+.articleThumbnail{width: 80px; border-radius: 15px; object-fit: cover;}
+.readLaterCard{background: linear-gradient(135deg, #f6f8fb 0%, #ffffff 100%); border-radius: 15px;}
+.removeX{width: 20px}
+.gradientButton{background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border: 1px solid #667eea; transition: all .3s;}
+.gradientButton:hover{transform: scale(1.05); transition: all .3s;}
+.shareButton{border: 1px solid lightgray !important}
+.artTit{background-color: rgba(255, 255, 255, 0.9)}
+
+.slideItem img{ width: 100%; object-fit: cover; height: 300px;}
+.slideItem{background: linear-gradient(135deg, #f6f8fb 0%, #ffffff 100%);; padding: 20px; border-radius: 20px; overflow: hidden; height: 300px !important;}
+
+.defaultText{color:white; background: rgba(102, 126, 234, 0.6)}
+.defaultSlide img{height: 100%; padding-right: 0}
+.faceSelect img{width: 10px}
+.storyImage img{width: 100%; object-fit: contain;}
+
+

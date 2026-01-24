@@ -24,12 +24,13 @@ export const fetchNews = (category = 'general') => {
       dispatch(fetchNewsLoading())
 
       const API_KEY = '968fefc2-4d92-470a-9c16-48c16d7b0972'
-      const API_URL = `https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fwww.crimeonline.com%2Fcategory%2Fweird-crime%2Ffeed%2F&api_key=xdhn2kohz8yvtddwwgbq6ohqtavmewwbk3ou671y`
+       const API_URL = `https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fwww.crimeonline.com%2Fcategory%2Fweird-crime%2Ffeed%2F&api_key=xdhn2kohz8yvtddwwgbq6ohqtavmewwbk3ou671y`
+
       
 
       const res = await fetch(API_URL)
       const data = await res.json()
-      const articlesWithImages = 
+      
     
 
       // // const combined =[...data.items, ...data1.items]

@@ -13,6 +13,9 @@ import Col from 'react-bootstrap/Col';
 import { BrowserRouter } from 'react-router-dom'
 import {Routes, Route} from 'react-router-dom'
 import ReadLaterSideBar from './components/ReadLater.jsx'
+import Story from './pages/Story.jsx'
+import SearchFunction from './components/SearchFunction.jsx'
+
 
 function App() {
 
@@ -21,16 +24,13 @@ function App() {
    <BrowserRouter>
     <Provider store={store}>
       <MyNav />
-      <Container>
-        <Row>
-          <Col xs={9}>
-            <NewsFeed />
-          </Col>
-          <Col xs={3}>
-            <ReadLaterSideBar />
-          </Col>
-     </Row>
-     </Container>
+      
+      <Routes>
+        <Route path ='/' element={<NewsFeed />} />
+        <Route path ='/Story/:title' element={<Story />} />
+        
+      </Routes>
+      
     </Provider>
     </BrowserRouter>
     

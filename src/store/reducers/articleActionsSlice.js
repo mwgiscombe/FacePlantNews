@@ -1,7 +1,8 @@
 import{
     ADD_TO_FAVORITES,
     HIDE,
-    READ_LATER
+    READ_LATER, 
+    REMOVE_FROM_READ_LATER
 } from '../actions/articleActions'
 
 const initialState= {
